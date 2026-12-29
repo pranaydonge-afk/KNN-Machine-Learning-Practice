@@ -35,6 +35,22 @@ This repository contains six hands-on projects implementing KNN for classificati
 - Matplotlib
 - Scikit-learn
 
+## Project Overview
+
+This repository demonstrates the implementation of the K-Nearest Neighbors algorithm across six different datasets.
+
+### Classification Projects
+- **Iris:** Multi-class flower classification.
+- **Raisin:** Binary classification of raisin varieties.
+- **Spambase:** Spam email classification.
+
+### Regression Projects
+- **Bike Sharing:** Predicting bike rental demand.
+- **Crop Yield:** Predicting agricultural crop yield.
+- **Medical Insurance:** Predicting medical insurance charges.
+
+Each project includes data preprocessing, feature scaling, model training, and performance evaluation.
+
 ## Author
 Pranay Donge
 
